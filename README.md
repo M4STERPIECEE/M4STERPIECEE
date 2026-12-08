@@ -81,6 +81,3 @@ Antananarivo, Madagascar 🇲🇬
         </br></br>
     </a>
 </div>
-<a href="https://github.com/M4STERPIECEE"> 
-    <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution stats" width="100%" />
-</a>
